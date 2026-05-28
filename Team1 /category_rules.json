@@ -1,0 +1,34 @@
+{
+  "categories": {
+    "Standard": {
+      "display_name": "Standard",
+      "allowed_entry_zones": ["main_entrance", "gate_a", "gate_b"],
+      "max_capacity": 500,
+      "admit_after": "14:00",
+      "admit_before": "23:00",
+      "allow_reentry": false,
+      "notes": "General admission. No early entry before doors open."
+    },
+    "VIP": {
+      "display_name": "VIP",
+      "allowed_entry_zones": ["main_entrance", "gate_a", "gate_b", "vip_entrance"],
+      "max_capacity": 100,
+      "admit_after": "12:00",
+      "admit_before": "23:00",
+      "allow_reentry": true,
+      "notes": "VIP guests may enter early and re-enter freely."
+    },
+    "Backstage": {
+      "display_name": "Backstage",
+      "allowed_entry_zones": ["backstage_only"],
+      "max_capacity": 30,
+      "admit_after": "10:00",
+      "admit_before": "23:59",
+      "allow_reentry": true,
+      "notes": "Restricted access. Backstage entrance only."
+    }
+  },
+  "active_zone": "main_entrance",
+  "enforce_time_windows": true,
+  "enforce_capacity": true
+}

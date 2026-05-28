@@ -1,0 +1,119 @@
+[
+  {
+    "timestamp": "2026-05-20T19:41:04.285904",
+    "code": "NG2546",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-20T19:41:17.122531",
+    "code": "AB1234",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-20T19:42:24.252014",
+    "code": "NG2546",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-20T19:43:04.544076",
+    "code": "NG2546",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-20T19:43:35.262942",
+    "code": "NG2546",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-20T19:43:50.234042",
+    "code": "111122223333",
+    "decision": "REJECTED",
+    "reason": "Code not found in database"
+  },
+  {
+    "timestamp": "2026-05-20T19:44:03.042661",
+    "code": "AB1234",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T12:59:02.323259",
+    "code": "555307762432",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T12:59:39.037610",
+    "code": "AB1234",
+    "decision": "REJECTED",
+    "reason": "Code not found in database"
+  },
+  {
+    "timestamp": "2026-05-27T12:59:50.031460",
+    "code": "MN6789",
+    "decision": "REJECTED",
+    "reason": "Code not found in database"
+  },
+  {
+    "timestamp": "2026-05-27T13:00:39.557056",
+    "code": "8.67696E+11",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T13:02:18.326307",
+    "code": "23433453433",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T18:18:16.451605",
+    "code": "606191574572",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T18:18:48.759627",
+    "code": "606191574572",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T18:19:23.382753",
+    "code": "456734680921",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "timestamp": "2026-05-27T18:19:50.713177",
+    "code": "347648065018",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)"
+  },
+  {
+    "code": "719849137170",
+    "timestamp": "2026-05-27T18:37:14.575651",
+    "decision": "ACCEPTED",
+    "category": "Standard",
+    "run_name": "default"
+  },
+  {
+    "code": "794095934148",
+    "timestamp": "2026-05-27T18:37:40.568566",
+    "decision": "ACCEPTED",
+    "category": "Standard",
+    "run_name": "default"
+  },
+  {
+    "code": "123456789101112",
+    "timestamp": "2026-05-27T18:39:27.923116",
+    "decision": "REJECTED",
+    "reason": "Invalid code format (must be 12 digits)",
+    "run_name": "default"
+  }
+]
